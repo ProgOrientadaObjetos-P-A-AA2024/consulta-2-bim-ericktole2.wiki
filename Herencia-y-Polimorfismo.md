@@ -2,6 +2,7 @@
 ## lenguaje de programación Python
 ### Herencia
 La herencia es un mecanismo que permite crear una nueva clase (clase hija o derivada) basada en una clase existente (clase padre o base). La clase hija hereda atributos y métodos de la clase padre, lo que promueve la reutilización del código y la creación de una jerarquía de clases.
+
 ![image](https://github.com/user-attachments/assets/920c1e9d-d69b-4678-b0a8-2f7e24ae7618)
 
 En este ejemplo, Hijo hereda de Padre, lo que significa que Hijo tiene acceso a los métodos y atributos de Padre. Además, Hijo puede definir sus propios métodos y atributos adicionales.
@@ -9,6 +10,7 @@ En este ejemplo, Hijo hereda de Padre, lo que significa que Hijo tiene acceso a 
 El polimorfismo es la capacidad de diferentes clases para ser tratadas como una instancia de la misma clase a través de una interfaz común. En otras palabras, un mismo método puede funcionar de manera diferente según el objeto que lo esté utilizando. Esto permite escribir código más flexible.
 
 En Python, el polimorfismo se logra principalmente a través de la herencia y la sobre escritura de métodos. Un ejemplo de polimorfismo es el siguiente:
+
 ![image](https://github.com/user-attachments/assets/9a06ac3e-0abe-4479-a5dd-541bc3f8d547)
 
 En este ejemplo, reproducir_sonido puede aceptar cualquier objeto que sea una instancia de Animal o de una clase derivada de Animal, y llamará al método hacer_sonido correspondiente. La implementación específica de hacer_sonido depende de la clase del objeto, demostrando así el concepto de polimorfismo.
